@@ -270,8 +270,7 @@ void Client::Connect(const std::string uri, const std::string slotname, const st
 			if (is_deathlink && GameData::IsLoaded())
 			{
 				isDead = true;
-				std::wstring source = StringOps::s2ws(data["data"]["cause"]);
-				GameData::PrintToConsole(source, source);
+
 				GameData::ReceiveDeath();
 			}
 			else if ((is_ringLink || is_hardRingLink) && GameData::IsLoaded())
